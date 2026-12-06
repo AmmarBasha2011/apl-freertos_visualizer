@@ -1,0 +1,20 @@
+{
+  "name": "freertos_visualizer",
+  "package": "freertos-visualizer",
+  "version": "1.0.0",
+  "title": "مكتبة freertos_visualizer — مكتبة freertos_visualizer للغة APL للغة APL",
+  "description": "مكتبة freertos_visualizer للغة APL. كلمات عربية للغة APL تلف حزمة freertos_visualizer.",
+  "entry": "freertos_visualizer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "freertos-visualizer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "freertos_visualizer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-freertos_visualizer"
+}
